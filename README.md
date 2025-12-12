@@ -11,7 +11,7 @@ My main tech stack is C++, python, Swift. My fav tools are Blender, Vscode.
 I've got a bunch of pinned projects.
 
 ## Tools & Tech
-- C++, Python, Swift
+- C++, C, Python, Swift, Go
 - Xcode, VScode
 
 ## A Bit About Me
